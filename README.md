@@ -1,1 +1,0 @@
-# AniLab-phone-v2_2_1-source
